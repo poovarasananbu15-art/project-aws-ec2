@@ -118,6 +118,6 @@ See the `screenshots/` folder for evidence of the EC2 instance, security group c
 
 ## Author
 
-**Your Name**
+**POOVARASAN A**
 
 Cloud Computing Fresher | AWS | Linux | Networking | Docker
